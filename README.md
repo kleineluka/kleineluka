@@ -1,9 +1,8 @@
 🎀 **henlo :)** to learn more about me, please see my [website](https://luka.moe)!
 <br>
 - my name is **zoey** (online i go by **luka**, like the vocaloid) 🌺 
-- i am comfortable with **english** or **deutsch** 🫶
 - you can contact me on **discord** at **kleineluka** 🍸
-- when not writing "code" (if you can call it that HAH), i enjoy [**cosplaying**](https://succubus.cafe) 👗
+- when not glued to my screen, i enjoy cosplaying 👗
 
 🫧 **and what do i do?**
 <br>
