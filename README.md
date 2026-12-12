@@ -6,6 +6,6 @@
 
 🫧 **and what do i do?**
 <br>
-- i like shaders, and i also make games 💗
+- i like shaders, making games, reverse engineering, and preservation 💗
 - check out my [projects here](https://luka.moe/projects) or my [resume here](https://luka.moe/resume) 🍒
 - you can [contact me](https://luka.moe/contact) if ya wanna work together~ 🫧
