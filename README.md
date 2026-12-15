@@ -2,7 +2,7 @@
 <br>
 - my name is **zoey** (online i go by **luka**, like the vocaloid) 🌺 
 - you can contact me on **discord** at **kleineluka** 🍸
-- when not glued to my screen, i enjoy cosplaying 👗
+- i enjoy collecting and cosplaying 👗
 
 **and what do i do?**
 <br>
